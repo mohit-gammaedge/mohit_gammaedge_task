@@ -1,0 +1,111 @@
+.user-api {
+  max-width: 920px;
+  margin: 32px auto 48px;
+  padding: 0 16px 32px;
+  text-align: left;
+  color: var(--text-h);
+}
+
+.user-api h2,
+.user-api h3 {
+  margin: 0 0 8px;
+}
+
+.user-api-note,
+.user-api-hint {
+  color: var(--text);
+  font-size: 15px;
+}
+
+.user-api-ok,
+.user-api-error {
+  padding: 10px 12px;
+  border-radius: 8px;
+}
+
+.user-api-ok {
+  background: #e8f7ee;
+  color: #146c36;
+}
+
+.user-api-error {
+  background: #fdecec;
+  color: #9f1d1d;
+}
+
+.user-api-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 16px;
+}
+
+.user-api-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 16px;
+  background: var(--bg);
+}
+
+.user-api label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.user-api input {
+  font: inherit;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text-h);
+}
+
+.user-api-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 120px;
+  gap: 12px;
+}
+
+.user-api-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.user-api button {
+  font: inherit;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--accent-border);
+  background: var(--accent-bg);
+  color: var(--text-h);
+  cursor: pointer;
+}
+
+.user-api button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.user-api table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.user-api th,
+.user-api td {
+  text-align: left;
+  padding: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+@media (max-width: 800px) {
+  .user-api-grid,
+  .user-api-row {
+    grid-template-columns: 1fr;
+  }
+}

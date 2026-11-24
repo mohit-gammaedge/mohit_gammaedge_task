@@ -1,0 +1,16 @@
+{
+  "scripts": {
+    "dev": "concurrently --kill-others-on-fail -n backend,frontend \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "node scripts/ensure-backend.js",
+    "dev:frontend": "npm run dev --prefix frontend/my-react-app-task"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "jsonwebtoken": "^9.0.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
