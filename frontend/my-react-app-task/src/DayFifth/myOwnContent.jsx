@@ -20,3 +20,9 @@
 // }
 
 // Important: We don't decrypt the hashed password. We verify the entered password against the stored hash.
+
+
+// ---------------------------*********************************************------------------------------
+
+// Docker basics
+// CI/CD overview
